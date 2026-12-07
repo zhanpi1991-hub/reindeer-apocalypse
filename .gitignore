@@ -1,0 +1,21 @@
+# Local build tooling and review output (never commit)
+_build/
+
+# Source and working files are not part of this repository
+*.psd
+*.psb
+*.jpg
+*.jpeg
+
+# Local release notes
+PUBLIC_RELEASE_AUDIT.md
+
+# Environment, caches and OS files
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+Thumbs.db
+Desktop.ini
+.DS_Store
